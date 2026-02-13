@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Only Haan Allowed 😌💖</title>
+
+<style>
+body {
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to top, #ffd6e8, #ffeaf4);
+}
+
+.container {
+  margin-top: 120px;
+}
+
+h1 {
+  color: #ff0066;
+  font-size: 30px;
+}
+
+button {
+  padding: 12px 28px;
+  font-size: 20px;
+  margin: 15px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  background-color: #ff4d88;
+  color: white;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.1);
+}
+
+.hidden {
+  display: none;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- Step 1 -->
+  <div id="step1">
+    <h1>Oye sunona baba… kya choose karoge? 😌💘</h1>
+    <button onclick="goStep2()">Haan 💖</button>
+    <button onclick="goStep2()">Haan 💞</button>
+  </div>
+
+  <!-- Step 2 -->
+  <div id="step2" class="hidden">
+    <h1>Only Haan allowed 😏 samjhe?</h1>
+    <button onclick="goStep3()">Haan Jaan 💓</button>
+    <button onclick="goStep3()">Haan Baby 💗</button>
+  </div>
+
+  <!-- Step 3 -->
+  <div id="step3" class="hidden">
+    <h1>Baby will you be my Valentine? 😘</h1>
+    <button onclick="showFinal()">Haan 😌</button>
+    <button onclick="showFinal()">Haan ❤️</button>
+  </div>
+
+  <!-- Final -->
+  <div id="final" class="hidden">
+    <h1>Love You Mera Bachcha ❤️</h1>
+    <p>Ab officially tum sirf haan hi bol sakte ho 😌💖</p>
+  </div>
+
+</div>
+
+<script>
+function goStep2() {
+  document.getElementById("step1").classList.add("hidden");
+  document.getElementById("step2").classList.remove("hidden");
+}
+
+function goStep3() {
+  document.getElementById("step2").classList.add("hidden");
+  document.getElementById("step3").classList.remove("hidden");
+}
+
+function showFinal() {
+  document.getElementById("step3").classList.add("hidden");
+  document.getElementById("final").classList.remove("hidden");
+}
+</script>
+
+</body>
+</html>
